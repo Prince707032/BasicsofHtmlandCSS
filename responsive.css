@@ -1,0 +1,115 @@
+/* @media(max-width:700px)
+{
+    body{
+        margin: 0px;
+        padding: 0px;
+    }
+    header{
+        scale: .5;
+        color: red;
+        border: 4px solid black;
+    }
+    nav ul li a{
+        color: darkred;
+        scale: .5;
+    }
+    .a
+    {
+        scale: .5;
+        background-color: lightcoral;
+        font-size: small;
+        width: 700px;
+        margin-left: -50px;
+        margin-top: -75px;
+    }
+     p
+        {
+            scale: .5;
+            background-color: lightcoral;
+            font-size: small;
+        }
+     #q{
+        background-color: blue;
+        color: white;
+
+            
+        } 
+        img{
+            height: 200px;
+            width: 400px;
+        }    
+        .pa{
+            scale: .5;
+            background-color: coral;
+            margin-top: -100px;
+            width: 100%;
+        }  
+        .ap{
+            scale: .5;
+            background-color: coral;
+            font-size: larger;
+        }
+        #h2{
+            margin-top: -75px;
+        }
+        .products{
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+        } 
+        .product {
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            padding: 10px;
+            margin: 10px;
+            text-align: center;
+            width: 150px;
+        } 
+        .product img {
+            max-width: 50%;
+            height: 100px;
+        }
+        .mainContainer{
+            scale: .5;
+            width: 450px;
+            height: 100px;
+            display: flex;
+            flex-wrap: nowrap;
+            margin-top: -100px;
+        }
+        .testimonial{
+            scale: .5;
+            display: flex;
+            width: 800px;
+            height:250px ;
+            border: 2px solid black;
+            justify-content: center;
+            margin-left: 160px;
+            margin-top: 200px;
+            background-color: lightyellow;
+            margin-left: -30px;
+
+        }
+        #form
+    {
+    display: flex;
+    margin-top: 25px;
+    margin-left: 50px;
+   }
+   #input{
+    width: 200px;
+    background-color: aqua;
+   }
+   #location{
+    scale: .5;
+    height: 200px;
+    width: 250px;
+   }
+   #footer{
+    scale: .5;
+    height: 300px;
+    width: 50%;
+    background-color: darkgreen;
+   }
+
+} */
